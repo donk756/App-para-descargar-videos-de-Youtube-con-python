@@ -4,13 +4,19 @@ Programa para descargar videos youtube - GUI
 
 import os
 import threading
-import tkinter as tk
-import  ttkbootstrap as ttk
-from ttkbootstrap.constants import PRIMARY, SUCCESS, DANGER
-from pytubefix import YouTube
+from paquetes.windows import VentanaPrincipal
+from paquetes.widgets import crear_widgets
 
 def main() -> None:
-    pass
+    config = {
+        'tema' : 'superhero',
+        'titulo' : 'Aplicación para descargar videos desde Youtube',
+        'geometria': '',
+    }
+    
+    win = VentanaPrincipal(config)
+    crear_widgets(win)
+    win.mainloop()
 
 if __name__ == '__main__':
     main()

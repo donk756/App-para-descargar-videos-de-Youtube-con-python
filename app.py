@@ -33,7 +33,6 @@ def descargar_video(enlace: str) -> None:
     print('Canales  disponibles:')
     linea(80)
     
-    
                 
     for stream in streams:
         datos_stream = (
